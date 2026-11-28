@@ -284,6 +284,7 @@ export function Ladder() {
               <input
                 ref={input}
                 id="ladder-answer"
+                dir="ltr"
                 inputMode="numeric"
                 autoComplete="off"
                 autoCorrect="off"

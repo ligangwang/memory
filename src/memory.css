@@ -629,6 +629,7 @@ select {
   padding: 8px;
 }
 .digit-slots {
+  direction: ltr;
   display: flex;
   justify-content: center;
   gap: 10px;
