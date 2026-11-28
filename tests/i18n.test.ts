@@ -44,6 +44,14 @@ test("each language gets its own text, patterns included", () => {
     id: "Kocok",
     ja: "シャッフル",
     ko: "섞기",
+    "zh-TW": "洗牌",
+    th: "สับไพ่",
+    ms: "Kocok",
+    fil: "I-shuffle",
+    hi: "फेंटें",
+    vi: "Xáo bài",
+    de: "Mischen",
+    fr: "Mélanger",
   };
   for (const [locale, text] of Object.entries(shuffle))
     assert.equal(translate("Shuffle", locale), text, locale);
@@ -51,6 +59,11 @@ test("each language gets its own text, patterns included", () => {
   assert.equal(translate("Which card was number 7?", "ja"), "7枚目はどのカード？");
   assert.equal(translate("{0} of clubs", "ko"), "클로버 {0}");
   assert.equal(translate("Q of hearts", "pt-BR"), "Q de copas");
+  assert.equal(translate("Q of hearts", "de"), "Herz Q");
+  assert.equal(translate("Round 3 · 5 digits", "vi"), "Vòng 3 · 5 chữ số");
+  assert.equal(translate("Number Ladder", "zh-TW"), "數字階梯");
+  // French keeps a no-break space before : ; ! ?
+  assert.equal(translate("Challenge sent!", "fr"), "Défi envoyé\u00a0!");
   // A filled-in part that is UI text itself is translated too.
   assert.equal(
     translate(
@@ -61,12 +74,26 @@ test("each language gets its own text, patterns included", () => {
   );
 });
 
+test("Thai and Hindi are in their own scripts, Traditional Chinese in Traditional characters", () => {
+  const THAI = /\p{Script=Thai}/u;
+  const DEVANAGARI = /\p{Script=Devanagari}/u;
+  for (const key of ["Shuffle", "Memorize the sequence.", "Pick a card"]) {
+    assert.ok(THAI.test(packs.th[key]), `th: ${key}`);
+    assert.ok(DEVANAGARI.test(packs.hi[key]), `hi: ${key}`);
+  }
+  for (const [key, value] of Object.entries(packs["zh-TW"])) {
+    // Simplified forms that Traditional Chinese writes differently.
+    assert.ok(!/[记数录设戏币战载帐号这们刚轮级发选单词时]/u.test(value), `zh-TW: ${key}`);
+  }
+  assert.ok(HAN.test(packs["zh-TW"]["Shuffle"]));
+});
+
 test("English, unknown languages and unknown text stay English, never Chinese", () => {
   for (const key of Object.keys(zh)) {
     assert.equal(translate(key, "en"), key);
-    assert.equal(translate(key, "fr"), key);
-    assert.equal(translate(key, "zh-TW"), key);
-    for (const locale of ["es", "pt-BR", "id", "ko"])
+    assert.equal(translate(key, "nl"), key);
+    assert.equal(translate(key, "zh-HK"), key);
+    for (const locale of ["es", "pt-BR", "id", "ko", "th", "ms", "fil", "hi", "vi", "de", "fr"])
       assert.ok(!HAN.test(translate(key, locale)), `${locale}: ${key}`);
     for (const locale of LANGUAGES.filter((l) => l !== "zh-CN" && l !== "en"))
       assert.equal(translate(key, locale), packs[locale][key], `${locale}: ${key}`);

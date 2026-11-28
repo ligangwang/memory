@@ -1,6 +1,6 @@
 {
   "id": "memory",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "title": {
     "en": "Memory",
     "zh": "记忆",
@@ -8,7 +8,15 @@
     "pt-BR": "Memória",
     "id": "Memori",
     "ja": "記憶",
-    "ko": "기억력"
+    "ko": "기억력",
+    "zh-TW": "記憶",
+    "th": "ความจำ",
+    "ms": "Memori",
+    "fil": "Memorya",
+    "hi": "याददाश्त",
+    "vi": "Trí nhớ",
+    "de": "Gedächtnis",
+    "fr": "Mémoire"
   },
   "description": {
     "en": "Play Number Ladder (up to 20 digits) and Card Ladder (a whole shuffled deck, faster each rung) for coins and badges, then practice the Major System with numbers, words and playing cards.",
@@ -17,9 +25,33 @@
     "pt-BR": "Jogue Number Ladder (até 20 dígitos) e Card Ladder (um baralho inteiro embaralhado, mais rápido a cada degrau) para ganhar moedas e medalhas; depois treine o Major System com números, palavras e cartas de baralho.",
     "id": "Mainkan Number Ladder (sampai 20 digit) dan Card Ladder (satu dek kocok penuh, makin cepat di setiap anak tangga) untuk mendapat koin dan lencana, lalu latih Major System dengan angka, kata, dan kartu remi.",
     "ja": "Number Ladder（最大20桁）と Card Ladder（シャッフルしたトランプ1組、段ごとにスピードアップ）でコインとバッジを獲得。Major System を数字・単語・トランプで練習できます。",
-    "ko": "Number Ladder(최대 20자리)와 Card Ladder(섞인 카드 한 벌, 단계마다 더 빨라져요)로 코인과 배지를 모아 보세요. 숫자, 단어, 트럼프 카드로 Major System도 연습할 수 있어요."
+    "ko": "Number Ladder(최대 20자리)와 Card Ladder(섞인 카드 한 벌, 단계마다 더 빨라져요)로 코인과 배지를 모아 보세요. 숫자, 단어, 트럼프 카드로 Major System도 연습할 수 있어요.",
+    "zh-TW": "玩數字階梯（最多 20 位數字）和撲克牌階梯（整副洗好的牌，一階比一階快）贏金幣和徽章；再用數字、單字和撲克牌練習數字編碼法。",
+    "th": "เล่น Number Ladder (สูงสุด 20 หลัก) และ Card Ladder (ไพ่ที่สับแล้วทั้งสำรับ เร็วขึ้นทุกขั้น) เพื่อรับเหรียญและเหรียญตรา แล้วฝึก Major System ด้วยตัวเลข คำศัพท์ และไพ่",
+    "ms": "Main Number Ladder (sehingga 20 digit) dan Card Ladder (satu dek penuh yang dikocok, lebih laju pada setiap anak tangga) untuk syiling dan lencana, kemudian latih Major System dengan nombor, perkataan dan daun terup.",
+    "fil": "Laruin ang Number Ladder (hanggang 20 digit) at Card Ladder (isang buong na-shuffle na deck, pabilis bawat baitang) para sa coin at badge, tapos i-praktis ang Major System gamit ang mga numero, salita at baraha.",
+    "hi": "सिक्कों और बैज के लिए Number Ladder (20 अंकों तक) और Card Ladder (फेंटी हुई पूरी गड्डी, हर सीढ़ी पर और तेज़) खेलें, फिर नंबरों, शब्दों और ताश के पत्तों से Major System का अभ्यास करें।",
+    "vi": "Chơi Number Ladder (tối đa 20 chữ số) và Card Ladder (cả bộ bài đã xáo, mỗi bậc một nhanh hơn) để nhận xu và huy hiệu, rồi luyện Major System với số, từ và bài tây.",
+    "de": "Spiel Number Ladder (bis zu 20 Ziffern) und Card Ladder (ein ganzes gemischtes Deck, mit jeder Sprosse schneller) um Münzen und Abzeichen, und übe dann das Major System mit Zahlen, Wörtern und Spielkarten.",
+    "fr": "Joue à Number Ladder (jusqu’à 20 chiffres) et Card Ladder (un paquet entier mélangé, plus rapide à chaque barreau) pour gagner des pièces et des badges, puis entraîne-toi au Major System avec des nombres, des mots et des cartes."
   },
-  "languages": ["en", "zh-CN", "es", "pt-BR", "id", "ja", "ko"],
+  "languages": [
+    "en",
+    "zh-CN",
+    "es",
+    "pt-BR",
+    "id",
+    "ja",
+    "ko",
+    "zh-TW",
+    "th",
+    "ms",
+    "fil",
+    "hi",
+    "vi",
+    "de",
+    "fr"
+  ],
   "entry": "index.html",
   "cover": "cover.jpg",
   "badges": [

@@ -8,6 +8,14 @@ import ptBR from "./locales/pt-BR.json";
 import id from "./locales/id.json";
 import ja from "./locales/ja.json";
 import ko from "./locales/ko.json";
+import zhTW from "./locales/zh-TW.json";
+import th from "./locales/th.json";
+import ms from "./locales/ms.json";
+import fil from "./locales/fil.json";
+import hi from "./locales/hi.json";
+import vi from "./locales/vi.json";
+import de from "./locales/de.json";
+import fr from "./locales/fr.json";
 import type { Locale } from "../sdk/dingn-sdk.js";
 
 type Pack = Record<string, string>;
@@ -18,6 +26,14 @@ export const packs: Record<string, Pack> = {
   id,
   ja,
   ko,
+  "zh-TW": zhTW,
+  th,
+  ms,
+  fil,
+  hi,
+  vi,
+  de,
+  fr,
 };
 /** Every language Memory speaks, English first (as game.json lists them). */
 export const LANGUAGES = ["en", ...Object.keys(packs)];
