@@ -1,6 +1,6 @@
 {
   "id": "memory",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "title": {
     "en": "Memory",
     "zh": "记忆",
@@ -8,7 +8,17 @@
     "pt-BR": "Memória",
     "id": "Memori",
     "ja": "記憶",
-    "ko": "기억력"
+    "ko": "기억력",
+    "ar": "الذاكرة",
+    "de": "Gedächtnis",
+    "fil": "Memory",
+    "fr": "Mémoire",
+    "hi": "याददाश्त",
+    "ms": "Memori",
+    "th": "ความจำ",
+    "ur-PK": "یادداشت",
+    "vi": "Trí nhớ",
+    "zh-TW": "記憶"
   },
   "description": {
     "en": "Play Number Ladder (up to 20 digits) and Card Ladder (a whole shuffled deck, faster each rung) for coins and badges, then practice the Major System with numbers, words and playing cards.",
@@ -17,9 +27,37 @@
     "pt-BR": "Jogue Number Ladder (até 20 dígitos) e Card Ladder (um baralho inteiro embaralhado, mais rápido a cada degrau) para ganhar moedas e medalhas; depois treine o Major System com números, palavras e cartas de baralho.",
     "id": "Mainkan Number Ladder (sampai 20 digit) dan Card Ladder (satu dek kocok penuh, makin cepat di setiap anak tangga) untuk mendapat koin dan lencana, lalu latih Major System dengan angka, kata, dan kartu remi.",
     "ja": "Number Ladder（最大20桁）と Card Ladder（シャッフルしたトランプ1組、段ごとにスピードアップ）でコインとバッジを獲得。Major System を数字・単語・トランプで練習できます。",
-    "ko": "Number Ladder(최대 20자리)와 Card Ladder(섞인 카드 한 벌, 단계마다 더 빨라져요)로 코인과 배지를 모아 보세요. 숫자, 단어, 트럼프 카드로 Major System도 연습할 수 있어요."
+    "ko": "Number Ladder(최대 20자리)와 Card Ladder(섞인 카드 한 벌, 단계마다 더 빨라져요)로 코인과 배지를 모아 보세요. 숫자, 단어, 트럼프 카드로 Major System도 연습할 수 있어요.",
+    "ar": "اربح العملات والشارات في سلّم الأرقام حتى 20 رقمًا وسلّم البطاقات بكامل رزمة مخلوطة تزداد سرعتها في كل مرحلة. ثم تدرّب على نظام الحفظ الصوتي باستخدام الأرقام والكلمات وأوراق اللعب.",
+    "de": "Sammle Münzen und Abzeichen in der Zahlenleiter mit bis zu 20 Ziffern und der Kartenleiter mit einem ganzen gemischten Deck, das auf jeder Stufe schneller wird. Übe danach das Major-System mit Zahlen, Wörtern und Spielkarten.",
+    "fil": "Kumita ng barya at badge sa Hagdan ng Numero, hanggang 20 digit, at sa Hagdan ng Baraha, isang buong barahang pabilis nang pabilis bawat baitang. Pagkatapos, magsanay sa Major System gamit ang mga numero, salita at baraha.",
+    "fr": "Gagnez des pièces et des badges sur l’échelle des nombres, jusqu’à 20 chiffres, et celle des cartes, avec un jeu complet de plus en plus rapide. Entraînez-vous ensuite au système majeur avec des nombres, des mots et des cartes.",
+    "hi": "सिक्कों और बैज के लिए संख्या सीढ़ी (20 अंकों तक) और ताश सीढ़ी (पूरी फेंटी गड्डी, हर पायदान पर तेज़) खेलें। फिर संख्याओं, शब्दों और ताश के साथ मेजर सिस्टम का अभ्यास करें।",
+    "ms": "Kumpul syiling dan lencana dalam Tangga Nombor sehingga 20 digit dan Tangga Kad dengan satu dek penuh yang semakin pantas di setiap anak tangga. Kemudian latih Sistem Major dengan nombor, perkataan dan kad permainan.",
+    "th": "เก็บเหรียญและป้ายจากบันไดตัวเลขสูงสุด 20 หลักและบันไดไพ่ที่ใช้ไพ่ครบสำรับและเร็วขึ้นทุกขั้น แล้วฝึกระบบเมเจอร์ด้วยตัวเลข คำศัพท์ และไพ่",
+    "ur-PK": "سکے اور بیج جیتنے کے لیے نمبروں کی سیڑھی میں 20 ہندسوں تک اور تاش کی سیڑھی میں پوری پھینٹی ہوئی گڈی کھیلیں، جو ہر درجے پر تیز ہوتی ہے۔ پھر نمبروں، الفاظ اور تاش کے ساتھ میجر سسٹم کی مشق کریں۔",
+    "vi": "Kiếm xu và huy hiệu trong Thang số (tối đa 20 chữ số) và Thang bài (cả bộ bài đã xáo, nhanh hơn ở mỗi bậc). Sau đó luyện hệ thống Major với số, từ ngữ và bài Tây.",
+    "zh-TW": "挑戰數字階梯（最多 20 位數）和撲克牌階梯（整副洗好的牌，每階加快），賺取金幣與徽章。再用數字、單字和撲克牌練習數字諧音記憶法。"
   },
-  "languages": ["en", "zh-CN", "es", "pt-BR", "id", "ja", "ko"],
+  "languages": [
+    "en",
+    "zh-CN",
+    "es",
+    "pt-BR",
+    "id",
+    "ja",
+    "ko",
+    "ar",
+    "de",
+    "fil",
+    "fr",
+    "hi",
+    "ms",
+    "th",
+    "ur-PK",
+    "vi",
+    "zh-TW"
+  ],
   "entry": "index.html",
   "cover": "cover.jpg",
   "badges": [
@@ -29,7 +67,22 @@
       "level": 5,
       "title": {
         "en": "Recall 5 digits on Number Ladder",
-        "zh": "在数字阶梯记住 5 位数字"
+        "zh": "在数字阶梯记住 5 位数字",
+        "ar": "5 أرقام في رقم المحرك",
+        "de": "5 Zahlen auf Nummer Ladder erinnern",
+        "fil": "5 ang mga numero ng mga numero sa isang ladder",
+        "fr": "5 chiffres sur le numéro de charge",
+        "hi": "5 अंक नंबर लोडर पर याद रखें",
+        "ms": "Mengingati 5 digit pada nombor ladder",
+        "th": "ค่าหมาย 5 หมายเลขบน Numbers",
+        "ur-PK": "5 اعداد و شمار پر یاد رکھیں",
+        "vi": "5 chữ số trên Number Ladder",
+        "zh-TW": "在數字階梯記住 5 位數字",
+        "es": "Recuerda 5 dígitos en Número de carga",
+        "pt-BR": "Recorda 5 dígitos no número de carga",
+        "id": "5 digit pada nomor ladder",
+        "ja": "数字充電器に5桁を記録する",
+        "ko": "5 숫자 로더에 5 숫자를 기억하십시오."
       }
     },
     {
@@ -38,7 +91,22 @@
       "level": 8,
       "title": {
         "en": "Recall 8 digits on Number Ladder",
-        "zh": "在数字阶梯记住 8 位数字"
+        "zh": "在数字阶梯记住 8 位数字",
+        "ar": "8 أرقام في رقم المحرك",
+        "de": "8 Zahlen auf Nummer Ladder erinnern",
+        "fil": "8 ang mga numero sa Number Ladder",
+        "fr": "8 chiffres sur le numéro de charge",
+        "hi": "8 अंक नंबर लोडर पर याद रखें",
+        "ms": "Mengingati 8 digit pada Nombor Ladder",
+        "th": "หมายเลข 8 ในจํานวนโหลด",
+        "ur-PK": "8 اعداد و شمار پر یاد رکھیں",
+        "vi": "8 chữ số trên Number Ladder",
+        "zh-TW": "在數字階梯記住 8 位數字",
+        "es": "Recuerda 8 cifras en Número de carga",
+        "pt-BR": "Recorda 8 dígitos no número de carga",
+        "id": "Mengingat 8 digit pada nomor ladder",
+        "ja": "数積の8桁を記憶する",
+        "ko": "8 숫자 로더에 숫자를 기억하십시오."
       }
     },
     {
@@ -47,7 +115,22 @@
       "level": 10,
       "title": {
         "en": "Recall 10 digits on Number Ladder",
-        "zh": "在数字阶梯记住 10 位数字"
+        "zh": "在数字阶梯记住 10 位数字",
+        "ar": "تذكر 10 أرقام على رقم المحرك",
+        "de": "10 Zahlen auf Nummer Ladder erinnern",
+        "fil": "10 ang mga numero sa isang numero ng ladder",
+        "fr": "10 chiffres sur le numéro de charge",
+        "hi": "नंबर लोडर पर 10 अंक याद रखें",
+        "ms": "Mengingati 10 digit pada nombor ladder",
+        "th": "บันทึก 10 หมายเลขบน Numbers",
+        "ur-PK": "10 اعداد و شمار پر یاد رکھیں",
+        "vi": "Nhớ 10 chữ số trên Number Ladder",
+        "zh-TW": "在數字階梯記住 10 位數字",
+        "es": "Recuerda 10 dígitos en Número de carga",
+        "pt-BR": "Recorda 10 dígitos no número de carga",
+        "id": "Mengingat 10 digit pada nomor ladder",
+        "ja": "数積の数字に10桁を記録する",
+        "ko": "숫자 로더에 10개 숫자를 기억하라"
       }
     },
     {
@@ -56,7 +139,22 @@
       "level": 12,
       "title": {
         "en": "Recall 12 digits on Number Ladder",
-        "zh": "在数字阶梯记住 12 位数字"
+        "zh": "在数字阶梯记住 12 位数字",
+        "ar": "إدخال 12 رقمًا على رقم المحرك",
+        "de": "12 Zahlen auf Nummer Ladder erinnern",
+        "fil": "Ang mga numero ng 12 na digits ay nag-iisip sa Number Ladder",
+        "fr": "Rappelez-vous 12 chiffres sur le numéro de charge",
+        "hi": "12 अंक नंबर लोडर पर याद रखें",
+        "ms": "Mengingati 12 digit pada nombor ladder",
+        "th": "ค่าจํา 12 หมายเลขในจํานวนโหลด",
+        "ur-PK": "12 اعداد و شمار پر یاد رکھیں",
+        "vi": "Nhớ 12 chữ số trên Number Ladder",
+        "zh-TW": "在數字階梯記住 12 位數字",
+        "es": "Recuerda 12 digitos en Número de carga",
+        "pt-BR": "Recorda 12 dígitos no número de carga",
+        "id": "Mengingat 12 digit pada nomor ladder",
+        "ja": "数字充電器に12桁を記録する",
+        "ko": "12 숫자 로더에 숫자를 기억하십시오."
       }
     },
     {
@@ -65,7 +163,22 @@
       "level": 15,
       "title": {
         "en": "Recall 15 digits on Number Ladder",
-        "zh": "在数字阶梯记住 15 位数字"
+        "zh": "在数字阶梯记住 15 位数字",
+        "ar": "15 رقمًا في عدد المحرك",
+        "de": "15 Zahlen auf Nummer Ladder zu erinnern",
+        "fil": "15 ang mga numero sa isang numero ng ladder",
+        "fr": "Rappelez-vous 15 chiffres sur le numéro de charge",
+        "hi": "15 अंक नंबर लोडर पर याद रखें",
+        "ms": "Mengingati 15 digit pada Nombor Ladder",
+        "th": "บันทึก 15 หมายเลขในจํานวนโหลด",
+        "ur-PK": "15 اعداد و شمار پر یاد رکھیں",
+        "vi": "15 chữ số trên Number Ladder",
+        "zh-TW": "在數字階梯記住 15 位數字",
+        "es": "Recuerda 15 digitos en Número de carga",
+        "pt-BR": "Recorda 15 dígitos no número de carga",
+        "id": "Mengingat 15 digit pada nomor ladder",
+        "ja": "数字充電器に15桁を記録する",
+        "ko": "15 숫자 로더에 숫자를 기억하십시오."
       }
     },
     {
@@ -74,7 +187,22 @@
       "level": 20,
       "title": {
         "en": "Recall 20 digits on Number Ladder",
-        "zh": "在数字阶梯记住 20 位数字"
+        "zh": "在数字阶梯记住 20 位数字",
+        "ar": "إدخال 20 رقمًا على رقم المحرك",
+        "de": "20 Zahlen auf Nummer Ladder erinnern",
+        "fil": "20 mga tagapagdag sa Number Ladder",
+        "fr": "20 chiffres sur le numéro de charge",
+        "hi": "20 अंक नंबर लोडर पर याद रखें",
+        "ms": "Mengingati 20 digit pada nombor rak",
+        "th": "บันทึก 20 หมายเลขบน Numbers",
+        "ur-PK": "نمبر لوڈ پر 20 اعداد کو یاد رکھیں",
+        "vi": "Nhớ 20 chữ số trên Number Ladder",
+        "zh-TW": "在數字階梯記住 20 位數字",
+        "es": "Recuerda 20 dígitos en la carga número",
+        "pt-BR": "Recorda 20 dígitos no número de carga",
+        "id": "Mengingat 20 digit pada nomor ladder",
+        "ja": "番号充電器で20桁を記録する",
+        "ko": "숫자 로더에 20개의 숫자를 기억하십시오."
       }
     },
     {
@@ -83,7 +211,22 @@
       "icon": "clock",
       "title": {
         "en": "Finish a daily challenge",
-        "zh": "完成一次每日挑战"
+        "zh": "完成一次每日挑战",
+        "ar": "تحدي يومي",
+        "de": "Beendete eine tägliche Herausforderung",
+        "fil": "Pagkatapos ng isang araw-araw challenge",
+        "fr": "Réservez un défi quotidien",
+        "hi": "एक दैनिक चुनौती को समाप्त करें",
+        "ms": "Menyelesaikan cabaran harian",
+        "th": "เสร็จสิ้นการท้าทายประจําวัน",
+        "ur-PK": "روزانہ ایک چیلنج کا خاتمہ",
+        "vi": "Kết thúc một thách thức hàng ngày",
+        "zh-TW": "完成一次每日挑戰",
+        "es": "Terminar un reto diario",
+        "pt-BR": "Fim de um desafio diário",
+        "id": "Menyelesaikan tantangan harian",
+        "ja": "日常の挑戦を終える",
+        "ko": "매일의 도전을 끝내기"
       }
     },
     {
@@ -92,7 +235,22 @@
       "icon": "heart",
       "title": {
         "en": "Pick a favorite word for a number",
-        "zh": "为一个数字选出最爱的单词"
+        "zh": "为一个数字选出最爱的单词",
+        "ar": "اقرأ كلمة مفضلة لعدد",
+        "de": "Wählen Sie ein Lieblingswort für eine Zahl",
+        "fil": "Pumunta ang isang favorite na kata para sa isang numero",
+        "fr": "Choisir un mot préféré pour un nombre",
+        "hi": "एक नंबर के लिए एक पसंदीदा शब्द चुनें",
+        "ms": "Pilih kata kegemaran untuk nombor",
+        "th": "เลือกคําที่ชื่นชอบสําหรับจํานวน",
+        "ur-PK": "ایک اعداد و شمار کے لئے پسندیدہ الفاظ کا انتخاب کریں",
+        "vi": "Chọn một từ yêu thích cho một số",
+        "zh-TW": "為一個數字選出最愛的單詞",
+        "es": "Seleccione una palabra favorita para un número",
+        "pt-BR": "Escolha uma palavra favorita para um número",
+        "id": "Pilih kata favorit untuk nomor",
+        "ja": "好きな言葉を数に選ぶ",
+        "ko": "숫자에 대한 좋아하는 단어를 선택하십시오."
       }
     },
     {
@@ -101,7 +259,22 @@
       "icon": "crown",
       "title": {
         "en": "Go through all 52 cards",
-        "zh": "练完全部 52 张牌"
+        "zh": "练完全部 52 张牌",
+        "ar": "اذهب من خلال جميع 52 بطاقة",
+        "de": "Gehen Sie durch alle 52 Karten",
+        "fil": "Pagkatapos ng 52 mga card",
+        "fr": "Passez toutes les 52 cartes",
+        "hi": "सभी 52 कार्डों के माध्यम से जाओ",
+        "ms": "Melalui semua 52 kad",
+        "th": "ผ่านทั้งหมด 52 บัตร",
+        "ur-PK": "تمام 52 کارڈوں کے ذریعے جاؤ",
+        "vi": "Đi qua tất cả 52 thẻ",
+        "zh-TW": "練完全部 52 張牌",
+        "es": "Pasar por todas las 52 tarjetas",
+        "pt-BR": "Passar por todos os 52 cartões",
+        "id": "Melalui semua 52 kartu",
+        "ja": "全52枚のカードを渡る",
+        "ko": "52 카드 모두를 통과하십시오"
       }
     },
     {
@@ -110,7 +283,22 @@
       "icon": "star",
       "title": {
         "en": "Recall a whole deck at 5 seconds a card",
-        "zh": "每张 5 秒，记住整副牌"
+        "zh": "每张 5 秒，记住整副牌",
+        "ar": "تذكر بطاقة كاملة في 5 ثوانٍ",
+        "de": "Ganzes Kartendeck bei 5 Sek. pro Karte merken",
+        "fil": "Mag-ingat ng isang buong deck sa 5 seconds sa isang card",
+        "fr": "Rappelez-vous un total de la carte en 5 secondes",
+        "hi": "एक कार्ड के 5 सेकंड में एक पूरे डिस्क को याद करें",
+        "ms": "Mengingati keseluruhan dek dalam 5 saat kad",
+        "th": "คิดเด็คเต็มรูปแบบใน 5 วินาที",
+        "ur-PK": "5 سیکنڈ میں ایک پورے ڈک کو یاد رکھیں",
+        "vi": "Nhớ một tấm thảm toàn bộ trong 5 giây",
+        "zh-TW": "每張 5 秒，記住整副牌",
+        "es": "Recuerda un total de la tarjeta en 5 segundos",
+        "pt-BR": "Recorda um disco inteiro em 5 segundos",
+        "id": "Mengingat seluruh dek dalam 5 detik kartu",
+        "ja": "カードを5秒で全デッキを思い出させる",
+        "ko": "카드에 5초 만에 전체 덮개를 기억하라"
       }
     },
     {
@@ -119,7 +307,22 @@
       "icon": "bolt",
       "title": {
         "en": "Recall a whole deck at 2 seconds a card",
-        "zh": "每张 2 秒，记住整副牌"
+        "zh": "每张 2 秒，记住整副牌",
+        "ar": "تذكر بطاقة كاملة في ثانية واحدة",
+        "de": "Ganzes Kartendeck bei 2 Sek. pro Karte merken",
+        "fil": "Pagkatapos ng isang pag-aalis sa 2 seconds, isang card",
+        "fr": "Rappelez-vous un total de la carte en 2 secondes",
+        "hi": "एक कार्ड के लिए 2 सेकंड में एक पूरे डिस्क को याद करें",
+        "ms": "Mengingati keseluruhan dek dalam 2 saat kad",
+        "th": "คิดเด็คทั้งหมดใน 2 วินาที บัตร",
+        "ur-PK": "ایک کارڈ میں 2 سیکنڈ میں پورے ڈک کو یاد رکھیں",
+        "vi": "Nhớ một tấm thảm toàn bộ trong 2 giây một thẻ",
+        "zh-TW": "每張 2 秒，記住整副牌",
+        "es": "Recuerda un total de la tarjeta en 2 segundos",
+        "pt-BR": "Recorda um disco inteiro em 2 segundos",
+        "id": "Mengingat seluruh dek dalam 2 detik kartu",
+        "ja": "カードで2秒で全デッキを思い出させる",
+        "ko": "카드에 2초 만에 전체 덮개를 기억하십시오."
       }
     },
     {
@@ -128,7 +331,22 @@
       "icon": "bolt",
       "title": {
         "en": "Recall a whole deck at 1 second a card",
-        "zh": "每张 1 秒，记住整副牌"
+        "zh": "每张 1 秒，记住整副牌",
+        "ar": "تذكر بطاقة كاملة في ثانية واحدة",
+        "de": "Ganzes Kartendeck bei 1 Sek. pro Karte merken",
+        "fil": "Mag-aalis ang isang buong deck sa 1 segundo sa isang card",
+        "fr": "Rappelez-vous une carte entière en 1 seconde",
+        "hi": "एक सेकंड में एक कार्ड को याद रखें",
+        "ms": "Mengingati keseluruhan dek dalam 1 saat kad",
+        "th": "คิดเด็กรอบทั้งหมดใน 1 วินาที บัตร",
+        "ur-PK": "1 سیکنڈ میں ایک پورے ڈک کو یاد رکھیں",
+        "vi": "Nhớ một tấm vỏ toàn bộ trong 1 giây một thẻ",
+        "zh-TW": "每張 1 秒，記住整副牌",
+        "es": "Recuerda un total de la tarjeta en 1 segundo",
+        "pt-BR": "Recorda um total de uma placa em 1 segundo",
+        "id": "Mengingat seluruh dek pada 1 detik kartu",
+        "ja": "1秒で全デッキを記憶するカード",
+        "ko": "1초에 전체 덮개를 기억하라 카드"
       }
     },
     {
@@ -137,7 +355,22 @@
       "icon": "crown",
       "title": {
         "en": "Recall a whole deck at half a second a card",
-        "zh": "每张半秒，记住整副牌"
+        "zh": "每张半秒，记住整副牌",
+        "ar": "تذكر كومة كاملة في نصف ثانية بطاقة",
+        "de": "Ganzes Kartendeck bei 0,5 Sek. pro Karte merken",
+        "fil": "Tandaan ang buong baraha sa 0.5 segundo kada card",
+        "fr": "Rappelez-vous une carte entière à moitié de seconde",
+        "hi": "एक आधे सेकंड में एक कार्ड को याद रखें",
+        "ms": "Mengingati satu dek penuh pada setengah saat kad",
+        "th": "คิดเด็กรอบทั้งหมดในครึ่งหนึ่งวินาทีบัตร",
+        "ur-PK": "ایک کل ڈک کو ایک سیکنڈ میں ایک کارڈ یاد رکھیں",
+        "vi": "Nhớ một tấm vỏ tròn trong nửa giây một thẻ",
+        "zh-TW": "每張半秒，記住整副牌",
+        "es": "Recuerda toda la baraja a 0,5 s por carta",
+        "pt-BR": "Recorda um total deca em meio segundo uma carta",
+        "id": "Mengingat seluruh dek pada setengah detik kartu",
+        "ja": "半分で全身のデッキを思い出し、一枚のカード",
+        "ko": "카드 한 초 반에 전체 덮개를 기억하십시오"
       }
     },
     {
@@ -146,7 +379,22 @@
       "icon": "crown",
       "title": {
         "en": "Recall a whole deck at 0.2 seconds a card",
-        "zh": "每张 0.2 秒，记住整副牌"
+        "zh": "每张 0.2 秒，记住整副牌",
+        "ar": "تذكر كومة كاملة في 0.2 ثانية بطاقة",
+        "de": "Ganzes Kartendeck bei 0,2 Sek. pro Karte merken",
+        "fil": "Mag-ingat ng isang buong deck sa 0.2 segundo ang isang card",
+        "fr": "Rappelez-vous un total de la carte en 0,2 secondes",
+        "hi": "एक कार्ड में 0.2 सेकंड में एक पूरे डिस्क को याद करें",
+        "ms": "Mengingati keseluruhan dek pada 0.2 saat kad",
+        "th": "คิดเด็คทั้งหมดใน 0.2 วินาที",
+        "ur-PK": "ایک کارڈ پر 0.2 سیکنڈ میں پورے ڈک کو یاد رکھیں",
+        "vi": "Nhớ một tấm thảm toàn bộ trong 0.2 giây một thẻ",
+        "zh-TW": "每張 0.2 秒，記住整副牌",
+        "es": "Recuerda un total de la tarjeta en 0.2 segundos",
+        "pt-BR": "Recorda um total de uma placa em 0,2 segundos",
+        "id": "Mengingat seluruh dek pada 0.2 detik kartu",
+        "ja": "カードで全デッキを 0.2秒で思い出させる",
+        "ko": "카드에서 0.2초에 전체 덮개를 기억하십시오."
       }
     },
     {
@@ -155,7 +403,22 @@
       "icon": "target",
       "title": {
         "en": "Recall 13 cards in a row on Card Ladder",
-        "zh": "在扑克牌阶梯连续记对 13 张"
+        "zh": "在扑克牌阶梯连续记对 13 张",
+        "ar": "تذكر 13 بطاقة في صف واحد على محفظة البطاقات",
+        "de": "13 Karten in einer Reihe auf dem Kartengeschäft zu erinnern",
+        "fil": "13 mga card sa isang tagapagdag sa Card Ladder",
+        "fr": "Rappelez-vous 13 cartes en une ligne sur le carré de carte",
+        "hi": "कार्ड लार्डर पर 13 कार्ड एक पंक्ति में याद करें",
+        "ms": "Mengingati 13 kad dalam satu baris pada Card Ladder",
+        "th": "บัตร 13 บัตรในถัดไปบนการ์ด Ladder",
+        "ur-PK": "کارڈ لوڈر پر ایک سیریز میں 13 کارڈ یاد رکھیں",
+        "vi": "13 thẻ trong một hàng trên Card Ladder",
+        "zh-TW": "在撲克牌階梯連續記對 13 張",
+        "es": "Recuerda 13 tarjetas en una línea en el cargador de tarjetas",
+        "pt-BR": "Recorda 13 cartões em uma sequência no Cartão de Carga",
+        "id": "Mengingat 13 kartu dalam satu urutan pada Card Ladder",
+        "ja": "カードロードに13枚のカードを一連で記憶する",
+        "ko": "카드 로더에 13 카드를 연속으로 기억하십시오."
       }
     },
     {
@@ -164,7 +427,22 @@
       "icon": "target",
       "title": {
         "en": "Recall 26 cards in a row on Card Ladder",
-        "zh": "在扑克牌阶梯连续记对 26 张"
+        "zh": "在扑克牌阶梯连续记对 26 张",
+        "ar": "تذكر 26 بطاقة في صف واحد على محفظة البطاقات",
+        "de": "26 Karten in Folge in der Kartenleiter merken",
+        "fil": "Pag-aari ng 26 mga card sa isang tagapagdag sa Card Ladder",
+        "fr": "Récupérer 26 cartes en une ligne sur le carré de carte",
+        "hi": "कार्ड लार्डर पर 26 कार्ड एक पंक्ति में याद करें",
+        "ms": "Mengingati 26 kad dalam satu baris pada Card Ladder",
+        "th": "บัตรจําลอง 26 บัตรในถัดไปบนบัตรโหลด",
+        "ur-PK": "26 کارڈ ایک سیریز میں کارڈ لوڈر پر یاد رکھیں",
+        "vi": "Nhớ 26 thẻ trong một hàng trên Card Ladder",
+        "zh-TW": "在撲克牌階梯連續記對 26 張",
+        "es": "Recuerda 26 tarjetas en una línea en el cargador de tarjetas",
+        "pt-BR": "Recorda 26 cartas em uma sequência no Cartão de Carga",
+        "id": "Mengingat 26 kartu dalam satu urutan pada Card Ladder",
+        "ja": "カードロードに順番で26枚のカードを記録",
+        "ko": "카드 로더에 26 카드를 한 줄로 기억하십시오."
       }
     }
   ]

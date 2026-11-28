@@ -10,6 +10,7 @@ import { ladderChallenge } from "./challenge";
 
 const sdk = await connect();
 document.documentElement.lang = sdk.locale;
+document.documentElement.dir = sdk.locale === "ar" || sdk.locale === "ur-PK" ? "rtl" : "ltr";
 const [saved, tab] = await Promise.all([
   loadSaved(sdk),
   sdk.storage.get("tab").catch(() => null),

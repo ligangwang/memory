@@ -305,6 +305,7 @@ function PracticeSession({ mode, digits }: { mode: Mode; digits: number }) {
                 mode === "word" ? "Find a word…" : "Find a number…",
               )}
               maxLength={mode === "word" ? 100 : 4}
+              dir="ltr"
               inputMode={mode === "word" ? "text" : "numeric"}
             />
             <button className="secondary-button" disabled={busy || saving}>
