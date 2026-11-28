@@ -269,11 +269,11 @@ export function CardLadder() {
                 {"♥".repeat(result.lives)}
                 {"♡".repeat(CARD_LIVES - result.lives)}
               </span>
-              <span>
+              <bdi dir="ltr">
                 {phase === "memorize"
                   ? `${shown + 1} / ${current.length}`
                   : `${picked.length} / ${current.length}`}
-              </span>
+              </bdi>
             </div>
           )}
           {phase === "memorize" && current[shown] && (
